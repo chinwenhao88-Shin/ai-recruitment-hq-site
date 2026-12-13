@@ -1,0 +1,356 @@
+{
+  "generated": "scripts/generate-assets.mjs",
+  "frame": {
+    "width": 32,
+    "height": 44,
+    "footY": 42
+  },
+  "characters": {
+    "ultra": {
+      "sheet": "assets/characters/ultra/ultra.png",
+      "anims": "assets/characters/ultra/ultra.json",
+      "columns": 10
+    },
+    "seven": {
+      "sheet": "assets/characters/seven/seven.png",
+      "anims": "assets/characters/seven/seven.json",
+      "columns": 10
+    },
+    "jack": {
+      "sheet": "assets/characters/jack/jack.png",
+      "anims": "assets/characters/jack/jack.json",
+      "columns": 10
+    },
+    "ace": {
+      "sheet": "assets/characters/ace/ace.png",
+      "anims": "assets/characters/ace/ace.json",
+      "columns": 10
+    },
+    "taro": {
+      "sheet": "assets/characters/taro/taro.png",
+      "anims": "assets/characters/taro/taro.json",
+      "columns": 10
+    },
+    "eddie": {
+      "sheet": "assets/characters/eddie/eddie.png",
+      "anims": "assets/characters/eddie/eddie.json",
+      "columns": 10
+    },
+    "tiga": {
+      "sheet": "assets/characters/tiga/tiga.png",
+      "anims": "assets/characters/tiga/tiga.json",
+      "columns": 10
+    },
+    "gaia": {
+      "sheet": "assets/characters/gaia/gaia.png",
+      "anims": "assets/characters/gaia/gaia.json",
+      "columns": 10
+    }
+  },
+  "furniture": {
+    "desk_ultra": {
+      "file": "assets/office/desk_ultra.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "desk_seven": {
+      "file": "assets/office/desk_seven.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "desk_jack": {
+      "file": "assets/office/desk_jack.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "desk_ace": {
+      "file": "assets/office/desk_ace.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "desk_taro": {
+      "file": "assets/office/desk_taro.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "desk_eddie": {
+      "file": "assets/office/desk_eddie.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "desk_tiga": {
+      "file": "assets/office/desk_tiga.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "desk_gaia": {
+      "file": "assets/office/desk_gaia.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "chair": {
+      "file": "assets/office/chair.png",
+      "width": 36,
+      "height": 46,
+      "ox": 18,
+      "oy": 28
+    },
+    "ceo_desk": {
+      "file": "assets/office/ceo_desk.png",
+      "width": 68,
+      "height": 66,
+      "ox": 18,
+      "oy": 32
+    },
+    "ceo_chair": {
+      "file": "assets/office/ceo_chair.png",
+      "width": 36,
+      "height": 54,
+      "ox": 18,
+      "oy": 36
+    },
+    "bookshelf_x": {
+      "file": "assets/office/bookshelf_x.png",
+      "width": 36,
+      "height": 64,
+      "ox": 18,
+      "oy": 46
+    },
+    "bookshelf_y": {
+      "file": "assets/office/bookshelf_y.png",
+      "width": 36,
+      "height": 64,
+      "ox": 18,
+      "oy": 46
+    },
+    "cabinet": {
+      "file": "assets/office/cabinet.png",
+      "width": 36,
+      "height": 50,
+      "ox": 18,
+      "oy": 32
+    },
+    "plant_big": {
+      "file": "assets/office/plant_big.png",
+      "width": 36,
+      "height": 64,
+      "ox": 18,
+      "oy": 46
+    },
+    "plant_small": {
+      "file": "assets/office/plant_small.png",
+      "width": 36,
+      "height": 52,
+      "ox": 18,
+      "oy": 34
+    },
+    "sofa_x": {
+      "file": "assets/office/sofa_x.png",
+      "width": 52,
+      "height": 54,
+      "ox": 18,
+      "oy": 28
+    },
+    "coffee_table": {
+      "file": "assets/office/coffee_table.png",
+      "width": 52,
+      "height": 40,
+      "ox": 18,
+      "oy": 14
+    },
+    "coffee_counter": {
+      "file": "assets/office/coffee_counter.png",
+      "width": 52,
+      "height": 62,
+      "ox": 18,
+      "oy": 36
+    },
+    "water_cooler": {
+      "file": "assets/office/water_cooler.png",
+      "width": 36,
+      "height": 54,
+      "ox": 18,
+      "oy": 36
+    },
+    "meeting_table": {
+      "file": "assets/office/meeting_table.png",
+      "width": 84,
+      "height": 60,
+      "ox": 34,
+      "oy": 18
+    },
+    "stool": {
+      "file": "assets/office/stool.png",
+      "width": 36,
+      "height": 32,
+      "ox": 18,
+      "oy": 14
+    },
+    "reception_desk": {
+      "file": "assets/office/reception_desk.png",
+      "width": 68,
+      "height": 62,
+      "ox": 18,
+      "oy": 28
+    },
+    "task_board": {
+      "file": "assets/office/task_board.png",
+      "width": 68,
+      "height": 82,
+      "ox": 18,
+      "oy": 48
+    },
+    "printer": {
+      "file": "assets/office/printer.png",
+      "width": 36,
+      "height": 42,
+      "ox": 18,
+      "oy": 24
+    },
+    "lamp": {
+      "file": "assets/office/lamp.png",
+      "width": 36,
+      "height": 60,
+      "ox": 18,
+      "oy": 42
+    },
+    "glass_x": {
+      "file": "assets/office/glass_x.png",
+      "width": 36,
+      "height": 54,
+      "ox": 18,
+      "oy": 36
+    },
+    "glass_y": {
+      "file": "assets/office/glass_y.png",
+      "width": 36,
+      "height": 54,
+      "ox": 18,
+      "oy": 36
+    },
+    "wall_x_plain": {
+      "file": "assets/office/wall_x_plain.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_y_plain": {
+      "file": "assets/office/wall_y_plain.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_x_window": {
+      "file": "assets/office/wall_x_window.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_y_window": {
+      "file": "assets/office/wall_y_window.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_x_art": {
+      "file": "assets/office/wall_x_art.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_y_art": {
+      "file": "assets/office/wall_y_art.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_x_clock": {
+      "file": "assets/office/wall_x_clock.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_y_clock": {
+      "file": "assets/office/wall_y_clock.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_x_screen": {
+      "file": "assets/office/wall_x_screen.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_y_screen": {
+      "file": "assets/office/wall_y_screen.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_x_sign": {
+      "file": "assets/office/wall_x_sign.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_y_sign": {
+      "file": "assets/office/wall_y_sign.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    },
+    "wall_corner": {
+      "file": "assets/office/wall_corner.png",
+      "width": 36,
+      "height": 80,
+      "ox": 18,
+      "oy": 62
+    }
+  },
+  "tiles": {
+    "open": "assets/tiles/open.png",
+    "wood": "assets/tiles/wood.png",
+    "ceo": "assets/tiles/ceo.png",
+    "meeting": "assets/tiles/meeting.png",
+    "lounge": "assets/tiles/lounge.png",
+    "reception": "assets/tiles/reception.png",
+    "deptA": "assets/tiles/deptA.png",
+    "deptB": "assets/tiles/deptB.png",
+    "deptC": "assets/tiles/deptC.png",
+    "deptD": "assets/tiles/deptD.png",
+    "mat": "assets/tiles/mat.png"
+  },
+  "fx": {
+    "sparkle": "assets/fx/sparkle.png",
+    "shadow": "assets/fx/shadow.png"
+  }
+}
